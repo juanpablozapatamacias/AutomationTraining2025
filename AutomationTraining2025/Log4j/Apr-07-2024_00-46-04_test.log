@@ -1,0 +1,7 @@
+2024-04-07 00:46:04 INFO  Log:20 - Starting Testing ...Test Suite is starting
+2024-04-07 00:46:04 INFO  Log:30 - Deleting Cookies
+2024-04-07 00:46:04 INFO  Log:30 - Maximizing the browser window
+2024-04-07 00:46:04 INFO  Log:30 - Applying the implicit wait during 10 seconds
+2024-04-07 00:46:04 INFO  Log:30 - Open the web site to test
+2024-04-07 00:46:12 INFO  Log:30 - Access to "Checkboxes" page
+2024-04-07 00:46:13 INFO  Log:25 - Ending Testing ...Test Suite is ending
